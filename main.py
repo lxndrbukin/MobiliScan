@@ -124,7 +124,7 @@ def generate(query, lang):
         "content": content
     })
     response = client.chat.completions.create(
-		model="gpt-4o-mini",
+		model="gpt-4.1-nano",
 		messages=st.session_state["messages"]
 	)
 
